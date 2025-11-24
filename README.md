@@ -104,7 +104,7 @@ Works on x86 and arm64 architectures.
 You can build the emulator docker image from the source root with:
 
 ```shell
-docker build . -t emulator -f build/docker/Dockerfile.ubuntu
+docker build . -t emulator --platform linux/amd64 -f build/docker/Dockerfile.ubuntu
 ```
 
 You can then invoke the emulator with:
